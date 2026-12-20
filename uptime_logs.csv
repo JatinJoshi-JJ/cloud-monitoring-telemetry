@@ -512,3 +512,6 @@ Timestamp,Service,URL,Status_Code,Latency_ms,Status,Alert_Triggered
 2026-12-20T17:59:26.384193+00:00,Google,https://www.google.com,200,73.67,UP,False
 2026-12-20T17:59:26.485727+00:00,GitHub Status,https://www.githubstatus.com,200,101.42,UP,False
 2026-12-20T17:59:26.533870+00:00,Simulated Down Endpoint,https://httpstat.us/503,0,48.03,DOWN,True
+2026-12-20T21:05:08.447604+00:00,Google,https://www.google.com,200,128.1,UP,False
+2026-12-20T21:05:08.587640+00:00,GitHub Status,https://www.githubstatus.com,200,139.96,UP,False
+2026-12-20T21:05:08.745727+00:00,Simulated Down Endpoint,https://httpstat.us/503,0,158.01,DOWN,True
